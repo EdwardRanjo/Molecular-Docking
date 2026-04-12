@@ -109,7 +109,7 @@ def dock(prepared_receptors, prepared_ligands):
         for receptor, ligand, energy in results:
             f.write(f"{receptor:<15}{ligand:<20}{energy:<15}\n")
 
-    #Ito gamiitin mo kung gusto mo csv
+    # Use this instead for .csv output file
     #with open("docking_results.csv", "w") as f:
     #    f.write("Receptor,Ligand,BindingEnergy\n")
     #
